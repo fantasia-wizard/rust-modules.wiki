@@ -25,6 +25,4 @@ Top left point of rectangle
 * bottom_right: Vec2<br>
 Bottom right point of rectangle
 ### Usage<br>
-Rectangle{ name: "Rectangle", top_left: Vec2, bottom_right: Vec2 }
-
-
+Rectangle{ name: "Rectangle", top_left: Vec2, bottom_right: Vec2 }<br>
