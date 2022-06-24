@@ -1,5 +1,6 @@
 # Shapes.rs
 ## Structs
+fmt::Display is implemented for all structures.
 * Vec2
 * Rectangle
 ## Vec2
