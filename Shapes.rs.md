@@ -3,6 +3,9 @@
 fmt::Display is implemented for all structures.
 * Vec2
 * Rectangle
+##Additional methods
+* exit()<br>
+Exits the program neatly, a good alternative to std::process::exit()
 ## Vec2
 Point in 2D space.  Used to define bounds of a rectangle or create a line along an axis.<br>
 ### Methods
