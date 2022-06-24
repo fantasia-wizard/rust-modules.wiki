@@ -3,7 +3,7 @@
 fmt::Display is implemented for all structures.
 * Vec2
 * Rectangle
-##Additional methods
+## Additional methods
 * exit()<br>
 Exits the program neatly, a good alternative to std::process::exit()
 ## Vec2
