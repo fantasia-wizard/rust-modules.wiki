@@ -4,8 +4,11 @@ fmt::Display is implemented for all structures.
 * Vec2(i32, i32)
 * Rectangle{ name: "Rectangle", top_left: Vec2, bottom_right: Vec2 }
 ## Additional methods
+These are methods that are not called on any specific object
 * exit()<br>
 Exits the program neatly, a good alternative to std::process::exit()
+* display_rects(Vec<Rectangle>)<br>
+Displays multiple rects to the standard output.
 ## Vec2
 Point in 2D space.  Used to define bounds of a rectangle or create a line along an axis.<br>
 ### Methods
