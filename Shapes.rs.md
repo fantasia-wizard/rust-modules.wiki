@@ -1,8 +1,8 @@
 # Shapes.rs
 ## Structs
 fmt::Display is implemented for all structures.
-* Vec2
-* Rectangle
+* Vec2(i32, i32)
+* Rectangle{ name: "Rectangle", top_left: Vec2, bottom_right: Vec2 }
 ## Additional methods
 * exit()<br>
 Exits the program neatly, a good alternative to std::process::exit()
@@ -11,8 +11,6 @@ Point in 2D space.  Used to define bounds of a rectangle or create a line along 
 ### Methods
 * intersects(target: Vec2) -> bool<br>
 checks if this Vec2 intersects the target Vec2.
-### Usage
-Vec2(i32, i32)
 ## Rectangle
 Rectangle in 2D space.
 ### Methods
@@ -29,5 +27,3 @@ Lifetime variable, affects nothing
 Top left point of rectangle
 * bottom_right: Vec2<br>
 Bottom right point of rectangle
-### Usage<br>
-Rectangle{ name: "Rectangle", top_left: Vec2, bottom_right: Vec2 }<br>
