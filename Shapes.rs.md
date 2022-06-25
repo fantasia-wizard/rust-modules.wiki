@@ -20,6 +20,8 @@ Rectangle in 2D space.
 Returns the area of the rectangle.
 * overlaps(target: Rectangle)<br>
 Checks if this rectangle overlaps the target rectangle.
+* display()<br>
+Displays this rectangle to the standard output.
 ### Properties
 * name: String (lifetime)<br>
 Lifetime variable, affects nothing
